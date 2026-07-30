@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CurrencyCalculator.Application/CurrencyCalculator.Application.csproj" />
+  <Project Path="CurrencyCalculator.Console/CurrencyCalculator.Console.csproj" />
+  <Project Path="CurrencyCalculator.Domain/CurrencyCalculator.Domain.csproj" />
+  <Project Path="CurrencyCalculator.Tests/CurrencyCalculator.Tests.csproj" />
+</Solution>
